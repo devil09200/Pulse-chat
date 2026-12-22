@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Android: Build Debug APK",
+      "type": "shell",
+      "command": "gradle :app:assembleDebug",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: Install Debug APK (ADB)",
+      "type": "shell",
+      "command": "gradle :app:installDebug",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: Run Debug Unit Tests",
+      "type": "shell",
+      "command": "gradle :app:testDebugUnitTest",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: Generate Gradle Wrapper (Windows/Linux)",
+      "type": "shell",
+      "command": "gradle wrapper",
+      "problemMatcher": []
+    }
+  ]
+}
